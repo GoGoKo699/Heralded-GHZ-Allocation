@@ -1,0 +1,5 @@
+# Heralded GHZ allocation
+
+When should a hub spend a broadcast bit? README.md gives the half-survival example and science/README.md specifies the time ordering. The reporters only see classical loss records. They cannot steer the quantum state.
+Why is a sorted posterior list optimal against any collective hub measurement? Read science/allocation.md on pinching increments and expected exact yield. For fixed asymptotic Bell rate, separate encoders and the cheaper joint monitor, use science/rates.md.
+Learning milestones are in learning/README.md. Compare models in references/README.md and see references/bibliography.md. Verification instructions are in verification/README.md for verification/check.py.
