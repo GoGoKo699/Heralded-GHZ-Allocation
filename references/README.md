@@ -1,0 +1,9 @@
+# What the two uplinks change
+
+[Assisted entanglement distillation](https://arxiv.org/abs/1011.1972) studies the ability of a helper to increase the yield at two endpoints. [Tang, Zhu and Wang](https://arxiv.org/abs/2612.46843) price a central broadcast with free reports and an adjustable supply of entanglement. Their separable-receiver argument already gives a downlink bound. Here a **fixed** register suffers flagged losses on two links. The communication problem includes a restriction on who knows each flag before the hub acts.
+
+[Noisy GHZ Broadcast Cost](https://github.com/GoGoKo699/Noisy-GHZ-Broadcast-Cost/blob/054b1dc819eb4981978eb102ee6311b3647f6533/science/results.md) studies phase noise without a loss mask. Its virtual maximally correlated state and coherence method are relevant. Its noisy-coordinate calculation and its lift to prior reports treat a different observation model. Here a revealed erasure fully dephases a coordinate in the virtual register. Telescoping all those dephasings in a single order gives one fractional budget valid for **every** mask and therefore an exact finite posterior allocation rule.
+
+The [erasure preview calculation](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/b324e6da1cb1197d104349e6067efadd7809a614/science/preview.md) uses compressed loss information to choose a placement in a repeatedly operated memory. The joint reporter here also uses binary type coding, but the amount of Bell entanglement is determined by an intersection of two independently observed masks. Separating their encoders changes the price even when no further quantum restriction is added.
+
+The [bibliography](bibliography.md) lists the principal sources. The codebook argument and converse refer to classical flag reports only. Quantum operations whose outcomes reach the hub before the broadcast are outside the result.
