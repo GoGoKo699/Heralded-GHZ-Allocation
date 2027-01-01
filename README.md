@@ -13,6 +13,14 @@ Suppose each receiver independently gets half its qubits on average, and the bro
 
 With no reports, the same broadcast budget gives only one Bell pair per sixteen slots. These rates count all supplied triples. The uplinks carry only classical loss information and cannot be used to steer the hub's quantum system.
 
+## How much must each monitor report?
+
+For correlated arrivals with full support, each monitor must send at least its conditional entropy to recover the full GHZ yield, and both asymmetric corner rates are attainable.
+
+[Read the argument](science/correlated-reports.md) · [Check the example](verification/check_correlated_reports.py)
+
+Run `python3 verification/check_correlated_reports.py` from the repository root.
+
 ## Read and reproduce
 
 [Setup and results](science/README.md) · [Finite allocation theorem](science/allocation.md) · [Separate and joint report rates](science/rates.md) · [30 milestones](learning/README.md) · [Literature](references/README.md) · [Reading guide](llms.txt)

@@ -8,6 +8,12 @@ Each of $`n`$ slots starts with a fresh state
 
 shared by a hub, Alice and Bob. The hub keeps every qubit. Alice and Bob have binary arrival masks $`X^n,Y^n`$ independent of the quantum source. Missing qubits are traced out and locally flagged. Let $`S_i=X_{i}Y_{i}`$ indicate an intact triple. There is no phase noise or other entanglement supply.
 
+## How much must each monitor report?
+
+For correlated arrivals with full support, each monitor must send at least its conditional entropy to recover the full GHZ yield, and both asymmetric corner rates are attainable.
+
+[Read the argument](correlated-reports.md) · [Check the example](../verification/check_correlated_reports.py)
+
 ## Order of operations
 
 1. Classical monitors report the loss flags. In the separate model each sends a simultaneous message depending only on its local mask, its private coins and independent public coins. No prior coordination using the current masks or quantum systems is allowed. In the joint model a single reporter sees both masks.
